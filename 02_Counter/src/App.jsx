@@ -20,7 +20,7 @@ function App() {
     <>
       <h1>Counter {counter} </h1>
       <button onClick={addValue}>Add Value</button>
-      <button onClick={addTwoValue}>Add Value</button>
+      <button onClick={addTwoValue}>Add Two Value</button>
       <button onClick={removeValue}>Remove Value</button>
     </>
   );
