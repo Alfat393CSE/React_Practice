@@ -30,7 +30,7 @@ function App() {
 
   const copyPasswordToClipboard = useCallback(() => {
     window.navigator.clipboard.writeText(password);
-    passwordRef.current?.focus();
+    passwordRef.current?.select();
   }, [password]);
 
   useEffect(() => {
@@ -48,6 +48,7 @@ function App() {
           className="outline-none w-full py-1 px-3"
           placeholder="Password"
           readOnly
+          ref={passwordRef}
         />
 
         <button
