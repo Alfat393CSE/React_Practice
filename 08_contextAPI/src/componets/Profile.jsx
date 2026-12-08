@@ -2,9 +2,9 @@ import { useContext } from "react";
 import UserContext from "../context/UserContext";
 
 function Profile() {
-    const {user} = useContext(UserContext)
+  const { user } = useContext(UserContext);
 
-    if (!user) return 
+  if (!user) return;
   return (
     <div>
       <h1>Welcome {user.username}</h1>

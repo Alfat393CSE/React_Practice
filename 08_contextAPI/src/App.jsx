@@ -1,10 +1,8 @@
-import Login from './componets/Login';
-import Profile from './componets/Profile';
-import UserContextProvider from './context/UserContextProvider';
-
+import Login from "./componets/Login";
+import Profile from "./componets/Profile";
+import UserContextProvider from "./context/UserContextProvider";
 
 function App() {
-
   return (
     <>
       <UserContextProvider>
@@ -16,4 +14,4 @@ function App() {
   );
 }
 
-export default App
+export default App;
