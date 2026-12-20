@@ -1,13 +1,17 @@
 // import { useState } from 'react'
 
+import Login from "./componets/Login";
+import Profile from "./componets/Profile";
+import UserContextProvider from "./context/UserContextProvider";
 
 function App() {
-  
   return (
-    <>
-    <h1>Hello World.</h1>
-    </>
-  )
+    <UserContextProvider>
+      <h1>Login Page</h1>
+      <Login />
+      <Profile />
+    </UserContextProvider>
+  );
 }
 
-export default App
+export default App;
